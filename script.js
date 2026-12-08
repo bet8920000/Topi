@@ -3,56 +3,76 @@ const products = document.querySelectorAll('.product-card');
 const bagCount = document.querySelector('#bagCount');
 const form = document.querySelector('#newsletterForm');
 const formMessage = document.querySelector('#formMessage');
-let cartItems = 0;
+const drawer = document.querySelector('#cartDrawer');
+const backdrop = document.querySelector('#drawerBackdrop');
+const drawerItems = document.querySelector('#drawerItems');
+const cartTotal = document.querySelector('#cartTotal');
+let cart = [];
 
-filters.forEach((filter) => {
-  filter.addEventListener('click', () => {
-    filters.forEach((item) => item.classList.remove('active'));
-    filter.classList.add('active');
-    const selected = filter.dataset.filter;
-    products.forEach((product) => {
-      product.hidden = selected !== 'all' && product.dataset.category !== selected;
-    });
-  });
-});
+const money = (value) => `$${value.toFixed(2)}`;
 
-document.querySelectorAll('.add-button').forEach((button) => {
-  button.addEventListener('click', () => {
-    cartItems += 1;
-    bagCount.textContent = cartItems;
-    const original = button.textContent;
-    button.textContent = 'AÑADIDO ✓';
-    setTimeout(() => { button.textContent = original; }, 1400);
-  });
-});
+function openCart() {
+  drawer.classList.add('is-open');
+  backdrop.classList.add('is-visible');
+  drawer.setAttribute('aria-hidden', 'false');
+  document.body.classList.add('no-scroll');
+}
+function closeCart() {
+  drawer.classList.remove('is-open');
+  backdrop.classList.remove('is-visible');
+  drawer.setAttribute('aria-hidden', 'true');
+  document.body.classList.remove('no-scroll');
+}
+function renderCart() {
+  bagCount.textContent = cart.length;
+  if (!cart.length) {
+    drawerItems.innerHTML = '<div class="empty-cart">Tu carrito está esperando un poco de brillo.<br /><a href="#favoritos">Explorar piezas <span>↗</span></a></div>';
+    cartTotal.textContent = '$0.00';
+    return;
+  }
+  drawerItems.innerHTML = cart.map((item, index) => `<div class="drawer-item"><div class="drawer-thumb ${item.image}"></div><div><strong>${item.name}</strong><small>${item.detail}</small><button class="remove-item" data-index="${index}">Quitar</button></div><b>${money(item.price)}</b></div>`).join('');
+  cartTotal.textContent = money(cart.reduce((total, item) => total + item.price, 0));
+  drawerItems.querySelectorAll('.remove-item').forEach((button) => button.addEventListener('click', () => { cart.splice(Number(button.dataset.index), 1); renderCart(); }));
+}
 
-document.querySelectorAll('.heart').forEach((heart) => {
-  heart.addEventListener('click', () => {
-    heart.textContent = heart.textContent === '♥' ? '♡' : '♥';
-    heart.style.color = heart.textContent === '♥' ? '#b89155' : '#fff';
-  });
-});
+filters.forEach((filter) => filter.addEventListener('click', () => {
+  filters.forEach((item) => item.classList.remove('active'));
+  filter.classList.add('active');
+  const selected = filter.dataset.filter;
+  products.forEach((product) => { product.hidden = selected !== 'all' && product.dataset.category !== selected; });
+}));
 
-form.addEventListener('submit', (event) => {
-  event.preventDefault();
-  formMessage.textContent = 'Gracias por suscribirte. Revisa tu correo para recibir tu descuento.';
-  form.reset();
-});
+document.querySelectorAll('.add-button').forEach((button) => button.addEventListener('click', () => {
+  const card = button.closest('.product-card');
+  const price = Number(card.querySelector('.product-info p').textContent.match(/\$(\d+\.\d+)/)[1]);
+  cart.push({ name: card.querySelector('h3').textContent, detail: card.querySelector('.product-info p').textContent, price, image: card.querySelector('.product-image').classList[1] });
+  renderCart();
+  button.classList.add('added');
+  button.textContent = 'AÑADIDO AL CARRITO ✓';
+  setTimeout(() => { button.classList.remove('added'); button.textContent = 'AÑADIR AL CARRITO'; }, 1300);
+  openCart();
+}));
 
-document.querySelector('.menu-toggle').addEventListener('click', () => {
-  const nav = document.querySelector('.main-nav');
-  const visible = nav.style.display === 'flex';
-  nav.style.display = visible ? '' : 'flex';
-  nav.style.position = 'absolute';
-  nav.style.top = '72px';
-  nav.style.left = '0';
-  nav.style.right = '0';
-  nav.style.padding = '24px 8vw';
-  nav.style.background = 'var(--cream)';
-  nav.style.flexDirection = 'column';
-});
+document.querySelectorAll('.heart').forEach((heart) => heart.addEventListener('click', () => {
+  const active = heart.classList.toggle('is-liked');
+  heart.textContent = active ? '♥' : '♡';
+  heart.setAttribute('aria-label', active ? 'Quitar de favoritos' : 'Añadir a favoritos');
+}));
+
+document.querySelector('#bagButton').addEventListener('click', openCart);
+document.querySelector('#drawerClose').addEventListener('click', closeCart);
+backdrop.addEventListener('click', closeCart);
+document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeCart(); });
+
+document.querySelector('.menu-toggle').addEventListener('click', () => document.querySelector('.main-nav').classList.toggle('mobile-open'));
+document.querySelectorAll('.main-nav a').forEach((link) => link.addEventListener('click', () => document.querySelector('.main-nav').classList.remove('mobile-open')));
 
 document.querySelector('#searchButton').addEventListener('click', () => {
-  const query = window.prompt('¿Qué joya estás buscando?');
-  if (query) window.alert(`Pronto podrás buscar “${query}” en todo el catálogo.`);
+  const query = window.prompt('Busca una pieza, por ejemplo: collar');
+  if (!query) return;
+  const text = query.toLowerCase();
+  products.forEach((product) => { product.hidden = !product.textContent.toLowerCase().includes(text); });
+  document.querySelector('#favoritos').scrollIntoView({ behavior: 'smooth' });
 });
+
+form.addEventListener('submit', (event) => { event.preventDefault(); formMessage.textContent = 'Gracias por suscribirte. Tu descuento llegará por correo.'; form.reset(); });
