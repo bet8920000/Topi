@@ -35,7 +35,7 @@ Lunero Jewelry es una experiencia visual de joyería con una dirección sobria y
 - **HTML5 semántico:** estructura de la tienda, catálogo, newsletter y carrito.
 - **CSS3:** sistema visual responsive, layout editorial, estados hover, overlays, tipografía y detalles dorados.
 - **JavaScript vanilla:** filtros de catálogo, favoritos, búsqueda, menú móvil, suscripción y carrito lateral.
-- **Imágenes locales:** las fotografías y el logotipo están dentro de `assets/images/`, para que la tienda no dependa de enlaces externos.
+- **Imágenes locales:** el logotipo y las fotografías editoriales de cuello, orejas, manos y producto están dentro de `assets/images/`, para que la tienda no dependa de enlaces externos.
 - **GitHub:** control de versiones y publicación del proyecto.
 
 ## Funciones principales
@@ -68,9 +68,11 @@ Topi/
 │   └── images/
 │       ├── lunero-logo.jpg
 │       ├── store-preview.png
-│       ├── hero.jpg
-│       ├── story.jpg
-│       └── fotografías de producto
+│       ├── lunero-detail.jpg
+│       ├── lunero-earrings.jpg
+│       ├── lunero-hands.jpg
+│       ├── lunero-necklace.jpg
+│       └── store-preview.png
 └── README.md
 ```
 
