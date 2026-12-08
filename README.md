@@ -116,4 +116,4 @@ Topi/
 
 ---
 
-<p align="center">Hecho con intención para LUNERO JEWELRY · Los Ángeles, California</p>
+<p align="center">Hecho con intención para LUNERO JEWELRY · Guanacaste, Costa Rica</p>
