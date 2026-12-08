@@ -67,11 +67,20 @@ document.addEventListener('keydown', (event) => { if (event.key === 'Escape') cl
 document.querySelector('.menu-toggle').addEventListener('click', () => document.querySelector('.main-nav').classList.toggle('mobile-open'));
 document.querySelectorAll('.main-nav a').forEach((link) => link.addEventListener('click', () => document.querySelector('.main-nav').classList.remove('mobile-open')));
 
-document.querySelector('#searchButton').addEventListener('click', () => {
-  const query = window.prompt('Busca una pieza, por ejemplo: collar');
-  if (!query) return;
-  const text = query.toLowerCase();
+const searchPanel = document.querySelector('#searchPanel');
+const searchInput = document.querySelector('#searchInput');
+const searchForm = document.querySelector('#searchForm');
+const openSearch = () => { searchPanel.classList.add('is-open'); searchPanel.setAttribute('aria-hidden','false'); setTimeout(() => searchInput.focus(), 250); };
+const closeSearch = () => { searchPanel.classList.remove('is-open'); searchPanel.setAttribute('aria-hidden','true'); };
+document.querySelector('#searchButton').addEventListener('click', openSearch);
+document.querySelector('#searchClose').addEventListener('click', closeSearch);
+searchForm.addEventListener('submit', (event) => {
+  event.preventDefault();
+  const text = searchInput.value.trim().toLowerCase();
+  if (!text) return;
+  filters.forEach((item) => item.classList.remove('active'));
   products.forEach((product) => { product.hidden = !product.textContent.toLowerCase().includes(text); });
+  closeSearch();
   document.querySelector('#favoritos').scrollIntoView({ behavior: 'smooth' });
 });
 

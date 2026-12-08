@@ -21,20 +21,24 @@
     </a>
     <nav class="main-nav" aria-label="Navegación principal">
       <a href="#colecciones">COLECCIONES</a>
+      <a href="#tipos">TIPOS DE JOYERÍA</a>
       <a href="#favoritos">FAVORITOS</a>
       <a href="#nosotros">NOSOTROS</a>
       <a href="#contacto">CONTACTO</a>
     </nav>
     <div class="header-actions">
       <button class="icon-button" id="searchButton" aria-label="Buscar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.5"></circle><path d="m16 16 5 5"></path></svg></button>
+      <button class="region-picker" aria-label="Seleccionar país y moneda"><span>🇺🇸</span><small>USD</small></button>
       <button class="icon-button" aria-label="Mi cuenta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"></circle><path d="M5.5 20c.6-3.2 2.8-5 6.5-5s5.9 1.8 6.5 5"></path></svg></button>
       <button class="icon-button bag-button" id="bagButton" aria-label="Carrito"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"></path><path d="M9 9V6a3 3 0 0 1 6 0v3"></path></svg><span id="bagCount">0</span></button>
     </div>
   </header>
+  <div class="search-panel" id="searchPanel" aria-hidden="true"><form id="searchForm"><label for="searchInput">BUSCAR EN LUNERO</label><div><input id="searchInput" type="search" placeholder="Collares, anillos, aretes..." autocomplete="off" /><button type="submit" aria-label="Buscar">↗</button></div></form><button class="search-close" id="searchClose" aria-label="Cerrar búsqueda">×</button></div>
 
   <main id="inicio">
     <section class="hero">
       <div class="hero-copy">
+        <div class="hero-brand-card"><img src="assets/images/lunero-logo.jpg" alt="LUNERO JEWELRY" /><span>COLECCIÓN 2026 · LOS ÁNGELES</span></div>
         <p class="eyebrow">JOYAS PARA TU HISTORIA</p>
         <h1>Brilla<br /><em>a tu manera.</em></h1>
         <p class="hero-text">Piezas delicadas, hechas para acompañarte todos los días y celebrar cada versión de ti.</p>
@@ -52,6 +56,11 @@
       <a class="category-card" href="#favoritos"><span class="category-number">02</span><span>ANILLOS</span><span>↗</span></a>
       <a class="category-card" href="#favoritos"><span class="category-number">03</span><span>ARETES</span><span>↗</span></a>
       <a class="category-card" href="#favoritos"><span class="category-number">04</span><span>ESENCIALES</span><span>↗</span></a>
+    </section>
+
+    <section class="jewelry-types" id="tipos" aria-label="Tipos de joyería">
+      <div class="types-heading"><p class="eyebrow">ENCUENTRA TU PIEZA</p><h2>Joyería para cada momento.</h2><p>Descubre pequeñas piezas que se sienten tuyas: delicadas, combinables y hechas para acompañarte.</p></div>
+      <div class="types-grid"><a href="#favoritos" class="type-card type-necklaces"><span>01</span><strong>Collares</strong><small>Capas que cuentan tu historia</small><b>↗</b></a><a href="#favoritos" class="type-card type-rings"><span>02</span><strong>Anillos</strong><small>Detalles para llevar contigo</small><b>↗</b></a><a href="#favoritos" class="type-card type-earrings"><span>03</span><strong>Aretes</strong><small>Luz en cada movimiento</small><b>↗</b></a><a href="#favoritos" class="type-card type-sets"><span>04</span><strong>Sets</strong><small>Combina sin pensarlo</small><b>↗</b></a></div>
     </section>
 
     <section class="editorial-ribbon" aria-label="Inspiración Lunero">
