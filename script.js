@@ -9,7 +9,7 @@ const drawerItems = document.querySelector('#drawerItems');
 const cartTotal = document.querySelector('#cartTotal');
 let cart = [];
 
-const money = (value) => `$${value.toFixed(2)}`;
+const money = (value) => `₡${Math.round(value).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.')}`;
 
 function openCart() {
   drawer.classList.add('is-open');
@@ -27,7 +27,7 @@ function renderCart() {
   bagCount.textContent = cart.length;
   if (!cart.length) {
     drawerItems.innerHTML = '<div class="empty-cart">Tu carrito está esperando un poco de brillo.<br /><a href="#favoritos">Explorar piezas <span>↗</span></a></div>';
-    cartTotal.textContent = '$0.00';
+    cartTotal.textContent = '₡0';
     return;
   }
   drawerItems.innerHTML = cart.map((item, index) => `<div class="drawer-item"><div class="drawer-thumb ${item.image}"></div><div><strong>${item.name}</strong><small>${item.detail}</small><button class="remove-item" data-index="${index}">Quitar</button></div><b>${money(item.price)}</b></div>`).join('');
@@ -44,7 +44,8 @@ filters.forEach((filter) => filter.addEventListener('click', () => {
 
 document.querySelectorAll('.add-button').forEach((button) => button.addEventListener('click', () => {
   const card = button.closest('.product-card');
-  const price = Number(card.querySelector('.product-info p').textContent.match(/\$(\d+\.\d+)/)[1]);
+  const priceText = card.querySelector('.product-info p').textContent.match(/₡([\d.]+)/)[1];
+  const price = Number(priceText.replace(/\./g, ''));
   cart.push({ name: card.querySelector('h3').textContent, detail: card.querySelector('.product-info p').textContent, price, image: card.querySelector('.product-image').classList[1] });
   renderCart();
   button.classList.add('added');

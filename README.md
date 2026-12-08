@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Joyería delicada para brillar a tu manera.</strong><br />
-  Tienda editorial responsive con catálogo, favoritos y carrito lateral.
+  Tienda editorial responsive con catálogo, favoritos, buscador y carrito lateral.
 </p>
 
 <p align="center">
@@ -16,11 +16,46 @@
 
 ## La tienda
 
+Lunero Jewelry es una experiencia de joyería con una dirección sobria y cálida: fondos crema, negro carbón, detalles dorados, tipografía editorial y fotografías consistentes de manos, orejas, cuello y producto. La “O” del nombre se representa como un gato en el logotipo oficial.
+
 <p align="center">
   <img src="assets/images/store-preview.png" alt="Vista previa de la tienda online Lunero Jewelry" width="100%" />
 </p>
 
-Lunero Jewelry es una experiencia visual de joyería con una dirección sobria y cálida: fondos crema, detalles dorados, tipografía editorial, fotografías de producto y una navegación clara. La “O” del nombre se representa como un gato en el logotipo oficial.
+## Recorrido UI/UX
+
+La presentación de abajo sigue el recorrido de una persona dentro de la tienda. Cada pantalla muestra una parte diferente del flujo y puede abrirse individualmente para verla en tamaño completo.
+
+### 1. Entrada de marca
+
+<a href="assets/images/ui-01-hero.png"><img src="assets/images/ui-01-hero.png" alt="Pantalla inicial con logo, hero y navegación de Lunero Jewelry" width="100%" /></a>
+
+El primer contacto presenta el logo oficial, la propuesta de valor, la navegación principal, el buscador, la bandera de Estados Unidos, la moneda USD y el acceso al carrito.
+
+### 2. Exploración por tipo de joyería
+
+<a href="assets/images/ui-02-colecciones.png"><img src="assets/images/ui-02-colecciones.png" alt="Sección UI de tipos de joyería: collares, anillos, aretes y sets" width="100%" /></a>
+
+La persona puede avanzar por las secciones **Collares**, **Anillos**, **Aretes** y **Sets**, con fotografías editoriales y llamadas claras para continuar hacia el catálogo.
+
+### 3. Catálogo y precios en Costa Rica
+
+<a href="assets/images/ui-03-catalogo-crc.png"><img src="assets/images/ui-03-catalogo-crc.png" alt="Catálogo de joyería con precios en colones costarricenses" width="100%" /></a>
+
+Los productos se muestran con precios en colones costarricenses:
+
+- Collar Sol Mini — **₡29.900**
+- Aretes Aura — **₡21.500**
+- Anillo Órbita — **₡18.900**
+- Collar Mía — **₡33.000**
+
+El catálogo incluye filtros, favoritos y acciones para añadir piezas al carrito.
+
+### 4. Compra y formas de pago
+
+<a href="assets/images/ui-04-pagos.png"><img src="assets/images/ui-04-pagos.png" alt="Sección de formas de pago de Lunero Jewelry" width="100%" /></a>
+
+El flujo termina con una sección clara de compra segura que presenta tarjetas, Apple Pay y PayPal, manteniendo la misma paleta negra y dorada de la marca.
 
 ## Tecnología utilizada
 
@@ -32,22 +67,24 @@ Lunero Jewelry es una experiencia visual de joyería con una dirección sobria y
   <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages" />
 </p>
 
-- **HTML5 semántico:** estructura de la tienda, catálogo, newsletter y carrito.
-- **CSS3:** sistema visual responsive, layout editorial, estados hover, overlays, tipografía y detalles dorados.
-- **JavaScript vanilla:** filtros de catálogo, favoritos, búsqueda, menú móvil, suscripción y carrito lateral.
-- **Imágenes locales:** el logotipo y las fotografías editoriales de cuello, orejas, manos y producto están dentro de `assets/images/`, para que la tienda no dependa de enlaces externos.
-- **GitHub:** control de versiones y publicación del proyecto.
+- **HTML5 semántico:** estructura de la tienda, colecciones, catálogo, pagos, newsletter y carrito.
+- **CSS3:** diseño responsive, layout editorial, tarjetas, estados hover, overlays, buscador y detalles dorados.
+- **JavaScript vanilla:** filtros, búsqueda, favoritos, menú móvil, suscripción, carrito lateral y subtotal en CRC.
+- **Imágenes locales:** logo oficial y fotografías editoriales de manos, orejas, cuello y producto dentro de `assets/images/`.
+- **GitHub:** control de versiones, documentación visual y publicación del proyecto.
 
 ## Funciones principales
 
-- Hero de marca con llamada a la acción.
-- Colecciones de collares, anillos, aretes y esenciales.
-- Filtros por categoría.
-- Favoritos con estado visual.
-- Carrito lateral con subtotal y eliminación de productos.
+- Logo oficial de LUNERO JEWELRY aplicado a la experiencia.
+- Colecciones de collares, anillos, aretes, sets y esenciales.
+- Buscador desplegable con resultados en el catálogo.
+- Selector de país y moneda con bandera.
+- Precios en colones costarricenses.
+- Filtros por categoría y favoritos.
+- Carrito lateral con subtotal en CRC y eliminación de productos.
+- Sección de formas de pago.
 - Menú móvil adaptable.
 - Formulario de suscripción con confirmación.
-- Logotipo oficial de LUNERO JEWELRY.
 
 ## Ejecutar localmente
 
@@ -67,12 +104,13 @@ Topi/
 ├── assets/
 │   └── images/
 │       ├── lunero-logo.jpg
-│       ├── store-preview.png
+│       ├── lunero-wordmark.jpg
 │       ├── lunero-detail.jpg
 │       ├── lunero-earrings.jpg
 │       ├── lunero-hands.jpg
 │       ├── lunero-necklace.jpg
-│       └── store-preview.png
+│       ├── store-preview.png
+│       └── ui-01-hero.png ... ui-04-pagos.png
 └── README.md
 ```
 
