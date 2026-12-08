@@ -1,7 +1,7 @@
 # LUNERO JEWELRY
 
 <p align="center">
-  <img src="assets/images/lunero-logo.jpg" alt="Logotipo oficial de Lunero Jewelry" width="260" />
+  <img src="assets/images/lunero-wordmark-transparent.png" alt="Logotipo oficial de Lunero Jewelry" width="360" />
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 ## La tienda
 
-Lunero Jewelry es una experiencia de joyería con una dirección sobria y cálida: fondos crema, negro carbón, detalles dorados, tipografía editorial y fotografías consistentes de manos, orejas, cuello y producto. La “O” del nombre se representa como un gato en el logotipo oficial.
+Lunero Jewelry es una experiencia de joyería editorial de lujo: fondo negro, detalles dorados, tipografía marfil y fotografías consistentes de manos, orejas, cuello y producto. La “O” del nombre se representa como un gato en el logotipo oficial.
 
 <p align="center">
   <img src="assets/images/store-preview.png" alt="Vista previa de la tienda online Lunero Jewelry" width="100%" />
