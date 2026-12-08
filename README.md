@@ -110,8 +110,8 @@ Topi/
 │       ├── lunero-earrings.jpg
 │       ├── lunero-hands.jpg
 │       ├── lunero-necklace.jpg
-│       ├── store-preview.png
-│       └── ui-01-hero.png ... ui-04-pagos.png
+│       ├── store-preview-chain-fixed.png
+│       └── ui-01-hero-chain-fixed.png ... ui-04-pagos-chain-fixed.png
 └── README.md
 ```
 
