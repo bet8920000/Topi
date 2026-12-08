@@ -8,3 +8,70 @@
 
 /* Navegación de tienda: buscador, región, logo protagonista y tipos de joyería */
 .region-picker{display:flex;align-items:center;gap:4px;color:var(--muted);font-size:12px;padding:4px}.region-picker small{font-size:8px;letter-spacing:.08em}.search-panel{position:fixed;z-index:12;top:78px;left:0;right:0;padding:25px 8vw;background:rgba(251,250,247,.98);border-bottom:1px solid var(--line);box-shadow:0 16px 30px rgba(30,20,10,.08);transform:translateY(-130%);transition:.3s;display:flex;justify-content:center}.search-panel.is-open{transform:translateY(0)}.search-panel form{width:min(680px,100%)}.search-panel label{display:block;font-size:9px;letter-spacing:.2em;color:var(--gold);margin-bottom:9px}.search-panel form>div{display:flex;border-bottom:1px solid var(--ink)}.search-panel input{flex:1;border:0;background:transparent;outline:0;padding:11px 0;font:19px 'Playfair Display';color:var(--ink)}.search-panel form button{font-size:20px}.search-close{position:absolute;right:5vw;top:28px;font-size:25px;color:var(--muted)}.hero-brand-card{display:flex;align-items:center;gap:14px;margin-bottom:30px}.hero-brand-card img{width:170px;height:73px;object-fit:cover;border-radius:0;box-shadow:0 8px 18px rgba(40,28,17,.12)}.hero-brand-card span{font-size:8px;letter-spacing:.16em;color:var(--muted);max-width:90px;line-height:1.6}.jewelry-types{padding:105px 5vw 30px;display:grid;grid-template-columns:.7fr 1.3fr;gap:70px;align-items:center}.types-heading h2{font:500 clamp(35px,4vw,56px)/1.04 'Playfair Display';margin:0;letter-spacing:-.03em}.types-heading>p:not(.eyebrow){color:var(--muted);font-size:13px;line-height:1.8;max-width:280px;margin-top:23px}.types-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.type-card{min-height:230px;padding:19px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;color:#fff;background-size:cover;background-position:center;transition:.25s}.type-card:before{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(15,12,10,.72),rgba(15,12,10,.04) 75%)}.type-card>*{position:relative;z-index:1}.type-card>span{position:absolute;top:17px;left:18px;color:#e1bf86;font-size:9px}.type-card strong{font:500 23px 'Playfair Display'}.type-card small{font-size:9px;color:#ded5c8;margin-top:5px}.type-card b{position:absolute;right:17px;bottom:18px;font-size:18px;font-weight:400}.type-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.type-necklaces{background-image:url('assets/images/lunero-necklace.jpg')}.type-rings{background-image:url('assets/images/lunero-hands.jpg')}.type-earrings{background-image:url('assets/images/lunero-earrings.jpg')}.type-sets{background-image:url('assets/images/lunero-detail.jpg')}@media(max-width:800px){.region-picker{display:none}.search-panel{top:70px;padding:22px 8vw}.search-close{right:8vw}.hero-brand-card{margin-bottom:24px}.hero-brand-card img{width:145px;height:62px}.jewelry-types{display:block;padding:75px 8vw 20px}.types-heading>p:not(.eyebrow){max-width:340px}.types-grid{grid-template-columns:repeat(2,1fr);gap:10px;margin-top:30px}.type-card{min-height:190px;padding:15px}.type-card strong{font-size:19px}}
+
+/* Dirección visual LUNERO — negro editorial, marfil y dorado */
+:root{--ink:#f3eee5;--muted:#a59d91;--cream:#0b0b0d;--sand:#141316;--gold:#c9a66b;--line:rgba(226,207,174,.16);--shadow:0 24px 70px rgba(0,0,0,.42)}
+body{background:var(--cream);color:var(--ink)}
+.announcement{background:#050506;color:#e8dfd2;border-bottom:1px solid var(--line)}
+.site-header{background:rgba(11,11,13,.94);border-bottom:1px solid var(--line);box-shadow:0 12px 35px rgba(0,0,0,.24)}
+.brand-seal,.footer-brand .brand-seal{width:137px;height:54px;object-fit:contain;object-position:center;filter:drop-shadow(0 5px 12px rgba(0,0,0,.28))}
+.brand{color:var(--ink)}
+.main-nav a:after{background:var(--gold)}
+.icon-button,.menu-toggle span{color:var(--ink);background:transparent}
+.bag-button span{background:var(--gold);color:#080808}
+.region-picker{color:var(--muted)}
+.main-nav.mobile-open{background:#0b0b0d;border-color:var(--line)}
+.hero{background:#0b0b0d}
+.hero-copy{background:radial-gradient(circle at 12% 15%,rgba(201,166,107,.08),transparent 35%)}
+.hero-brand-card{align-items:center}
+.hero-brand-card img{width:190px;height:82px;object-fit:contain;box-shadow:none;filter:drop-shadow(0 8px 20px rgba(0,0,0,.35))}
+.hero-brand-card span{color:var(--muted)}
+.hero h1{color:#f4eee4}
+.hero h1 em,.newsletter h2 em{color:#c9a66b}
+.hero-text{color:#b4aca0}
+.button-dark{background:#eee5d7;color:#111;box-shadow:0 10px 26px rgba(0,0,0,.32)}
+.button-dark:hover{background:var(--gold);color:#080808}
+.button-outline{border-color:var(--gold);color:var(--ink)}
+.button-outline:hover{background:var(--gold);color:#0b0b0d}
+.hero-proof{color:#9f978b}
+.hero-proof i{background:rgba(226,207,174,.3)}
+.hero-art{background:linear-gradient(120deg,rgba(8,8,10,.18),rgba(8,8,10,.58)),url('assets/images/lunero-detail.jpg') center 42%/cover}
+.hero-card{background:rgba(12,12,14,.88);color:#f2e7d7;border:1px solid var(--line);box-shadow:var(--shadow)}
+.sun-disc{background:#b48a50;opacity:.38}
+.category-strip,.editorial-ribbon,.products-section{background:var(--cream)}
+.category-card{border-color:var(--line)}
+.category-card:before{background:var(--gold)}
+.eyebrow,.category-number,.add-button{color:var(--gold)}
+.editorial-ribbon{padding-top:78px}
+.ribbon-photo:after{background:linear-gradient(0deg,rgba(5,5,7,.78),transparent 75%)}
+.section-heading h2,.story-copy h2,.newsletter h2,.types-heading h2{color:#f3eee5}
+.filter{color:#958d82}
+.filter.active,.filter:hover{color:var(--ink);border-color:var(--gold)}
+.product-card{border-color:var(--line)}
+.product-image{background-color:#171518;box-shadow:0 12px 30px rgba(0,0,0,.2)}
+.badge{background:#eee5d7;color:#131214;box-shadow:0 5px 15px rgba(0,0,0,.22)}
+.badge.dark{background:#050506;color:#f2e7d7;border:1px solid var(--line)}
+.product-info p,.types-heading>p:not(.eyebrow),.story-copy p:not(.eyebrow),.newsletter>p:not(.eyebrow):not(.form-message){color:#aaa196}
+.payment-section{background:#050506;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.payment-card{background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.018));border-color:rgba(226,207,174,.2)}
+.payment-card:hover{background:linear-gradient(145deg,rgba(201,166,107,.18),rgba(255,255,255,.03));border-color:var(--gold)}
+.story-section{background:#151316}
+.story-image{background:linear-gradient(120deg,rgba(5,5,7,.08),rgba(5,5,7,.38)),url('assets/images/lunero-necklace.jpg') center/cover}
+.story-copy:before{color:rgba(201,166,107,.13)}
+.story-notes{border-color:rgba(201,166,107,.32)}
+.newsletter{background:#151316;border-top:1px solid var(--line)}
+.newsletter form{border-color:rgba(226,207,174,.5)}
+.newsletter input{color:var(--ink)}
+.newsletter input::placeholder{color:#857d73}
+.site-footer{background:#050506;border-color:var(--line);color:#958d82}
+.footer-brand{color:var(--ink)}
+.footer-links a:hover,.empty-cart a{color:var(--ink)}
+.cart-drawer{background:#101012;color:var(--ink);box-shadow:-18px 0 65px rgba(0,0,0,.5)}
+.drawer-head,.drawer-footer,.drawer-item{border-color:var(--line)}
+.drawer-close{color:#b7aea2}
+.search-panel{top:78px;background:rgba(11,11,13,.98);border-color:var(--line);box-shadow:0 18px 35px rgba(0,0,0,.38)}
+.search-panel input{color:var(--ink)}
+.search-panel form>div{border-color:var(--gold)}
+.search-close{color:#b7aea2}
+.decorative-rule i{background:var(--gold)}
+@media(max-width:800px){.brand-seal,.footer-brand .brand-seal{width:118px;height:45px}.hero-brand-card img{width:155px;height:67px}.search-panel{top:70px}}

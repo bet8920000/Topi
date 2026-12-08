@@ -105,6 +105,7 @@ Topi/
 │   └── images/
 │       ├── lunero-logo.jpg
 │       ├── lunero-wordmark.jpg
+│       ├── lunero-wordmark-transparent.png
 │       ├── lunero-detail.jpg
 │       ├── lunero-earrings.jpg
 │       ├── lunero-hands.jpg
