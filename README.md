@@ -19,7 +19,7 @@
 Lunero Jewelry es una experiencia de joyería editorial de lujo: fondo negro, detalles dorados, tipografía marfil y fotografías consistentes de manos, orejas, cuello y producto. La “O” del nombre se representa como un gato en el logotipo oficial.
 
 <p align="center">
-  <img src="assets/images/store-preview.png" alt="Vista previa de la tienda online Lunero Jewelry" width="100%" />
+  <img src="assets/images/store-preview-chain-fixed.png" alt="Vista previa de la tienda online Lunero Jewelry" width="100%" />
 </p>
 
 ## Recorrido UI/UX
@@ -28,19 +28,19 @@ La presentación de abajo sigue el recorrido de una persona dentro de la tienda.
 
 ### 1. Entrada de marca
 
-<a href="assets/images/ui-01-hero.png"><img src="assets/images/ui-01-hero.png" alt="Pantalla inicial con logo, hero y navegación de Lunero Jewelry" width="100%" /></a>
+<a href="assets/images/ui-01-hero-chain-fixed.png"><img src="assets/images/ui-01-hero-chain-fixed.png" alt="Pantalla inicial con logo, hero y navegación de Lunero Jewelry" width="100%" /></a>
 
 El primer contacto presenta el logo oficial, la propuesta de valor, la navegación principal, el buscador, la bandera de Estados Unidos, la moneda USD y el acceso al carrito.
 
 ### 2. Exploración por tipo de joyería
 
-<a href="assets/images/ui-02-colecciones.png"><img src="assets/images/ui-02-colecciones.png" alt="Sección UI de tipos de joyería: collares, anillos, aretes y sets" width="100%" /></a>
+<a href="assets/images/ui-02-colecciones-chain-fixed.png"><img src="assets/images/ui-02-colecciones-chain-fixed.png" alt="Sección UI de tipos de joyería: collares, anillos, aretes y sets" width="100%" /></a>
 
 La persona puede avanzar por las secciones **Collares**, **Anillos**, **Aretes** y **Sets**, con fotografías editoriales y llamadas claras para continuar hacia el catálogo.
 
 ### 3. Catálogo y precios en Costa Rica
 
-<a href="assets/images/ui-03-catalogo-crc.png"><img src="assets/images/ui-03-catalogo-crc.png" alt="Catálogo de joyería con precios en colones costarricenses" width="100%" /></a>
+<a href="assets/images/ui-03-catalogo-crc-chain-fixed.png"><img src="assets/images/ui-03-catalogo-crc-chain-fixed.png" alt="Catálogo de joyería con precios en colones costarricenses" width="100%" /></a>
 
 Los productos se muestran con precios en colones costarricenses:
 
@@ -53,7 +53,7 @@ El catálogo incluye filtros, favoritos y acciones para añadir piezas al carrit
 
 ### 4. Compra y formas de pago
 
-<a href="assets/images/ui-04-pagos.png"><img src="assets/images/ui-04-pagos.png" alt="Sección de formas de pago de Lunero Jewelry" width="100%" /></a>
+<a href="assets/images/ui-04-pagos-chain-fixed.png"><img src="assets/images/ui-04-pagos-chain-fixed.png" alt="Sección de formas de pago de Lunero Jewelry" width="100%" /></a>
 
 El flujo termina con una sección clara de compra segura que presenta tarjetas, Apple Pay y PayPal, manteniendo la misma paleta negra y dorada de la marca.
 
