@@ -63,6 +63,12 @@ El flujo termina con una sección clara de compra segura que presenta tarjetas, 
 
 La paleta negra y dorada, la jerarquía editorial y las tarjetas de compra presentan la colección **Patchwork Studio & Gem Pop** y sus variantes **Olive Suede**, **Burgundy Croc**, **Espresso Leather** y **Noir Classic**. Los bolsos regulares tienen un precio de **₡45.000** y la pieza limitada **Patchwork Studio & Gem Pop** cuesta **₡60.000**.
 
+### 6. Colección de accesorios y óptica
+
+<a href="assets/images/ui-06-accesorios-optica-lunero.png"><img src="assets/images/ui-06-accesorios-optica-lunero.png" alt="Colección LUNERO de cinco relojes Quartz y cinco monturas geométricas" width="100%" /></a>
+
+La sección reúne cinco relojes de la serie **Candado Felino** (W-01–W-05) y cinco monturas geométricas (E-01–E-05). Los acabados **Verde Oliva**, **Tartán Escocés**, **Patchwork Multicolor** y **Tonos Oscuros** coordinan ambas líneas.
+
 ## Tecnología utilizada
 
 <p>
@@ -117,7 +123,10 @@ Topi/
 │       ├── lunero-hands.jpg
 │       ├── lunero-necklace.jpg
 │       ├── store-preview-chain-fixed.png
-│       └── ui-01-hero-chain-fixed.png ... ui-05-bolsos-jewelry-palette-olive-fixed.png
+│       ├── ui-01-hero-chain-fixed.png ... ui-06-accesorios-optica-lunero.png
+│       └── accessories/
+│           ├── watch-w01-olive.jpg ... watch-w05-patchwork.jpg
+│           └── eyewear-e01-tortoise-amber.jpg ... eyewear-e05-patchwork-studs.jpg
 └── README.md
 ```
 
