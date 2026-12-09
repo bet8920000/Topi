@@ -1,3 +1,4 @@
+// Lunero storefront interactions.
 const catalog = [
   { id:'sol-mini', name:'Collar Sol Mini', category:'necklaces', price:29900, material:'Oro 14k · cadena hipoalergénica', availability:8, description:'Un punto de luz delicado para llevar solo o en capas. Diseñado para acompañar todos tus días.', variants:['Dorado · 40 cm','Dorado · 45 cm'], image:'image-one' },
   { id:'aura', name:'Aretes Aura', category:'earrings', price:21500, material:'Baño de oro 18k · acero quirúrgico', availability:12, description:'Aros ligeros con una silueta limpia que ilumina cada movimiento.', variants:['Pequeño','Mediano'], image:'image-two' },
