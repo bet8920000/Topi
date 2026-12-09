@@ -17,7 +17,7 @@
 
 ## Derechos de marca y activos visuales
 
-La marca **LUNERO**, **LUNERO JEWELRY**, sus logotipos y los activos visuales propios identificados en [`LICENSE-ASSETS.md`](LICENSE-ASSETS.md) son de Andrus Torres Pineda y tienen todos los derechos reservados. No se concede una licencia pública para reutilizarlos. El código fuente especificado en [`LICENSE`](LICENSE) se mantiene bajo CC0 1.0. Las versiones anteriores del repositorio se publicaron bajo CC0; este cambio no retira retroactivamente los derechos ya concedidos sobre esas versiones.
+La marca **LUNERO**, **LUNERO JEWELRY**, sus logotipos y los activos visuales propios identificados en [`LICENSE-ASSETS.md`](LICENSE-ASSETS.md) son de Betany Torres Pineda y tienen todos los derechos reservados. No se concede una licencia pública para reutilizarlos. El código fuente especificado en [`LICENSE`](LICENSE) se mantiene bajo CC0 1.0. Las versiones anteriores del repositorio se publicaron bajo CC0; este cambio no retira retroactivamente los derechos ya concedidos sobre esas versiones.
 
 ## La tienda
 

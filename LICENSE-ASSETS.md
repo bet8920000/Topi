@@ -1,6 +1,6 @@
 # Licencia propietaria de marca y activos visuales
 
-**Titular:** Andrus Torres Pineda, para la marca LUNERO JEWELRY.
+**Titular:** Betany Torres Pineda, para la marca LUNERO JEWELRY.
 **Vigencia en este repositorio:** versiones publicadas desde el 8 de diciembre de 2026.
 
 ## Activos cubiertos
@@ -21,4 +21,4 @@ La visualización del repositorio y los enlaces a él no transfieren derechos ni
 
 Los derechos de autor y los derechos de marca que correspondan permanecen reservados al titular. La publicación de este aviso no constituye por sí sola el registro de una marca ni amplía derechos sobre materiales de terceros. Si un archivo incluye material de terceros, prevalecen los derechos y licencias de su titular sobre ese material.
 
-**© 2026 Andrus Torres Pineda. LUNERO JEWELRY. Todos los derechos reservados sobre los activos propios cubiertos por esta licencia.**
+**© 2026 Betany Torres Pineda. LUNERO JEWELRY. Todos los derechos reservados sobre los activos propios cubiertos por esta licencia.**
