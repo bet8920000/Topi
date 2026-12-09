@@ -63,11 +63,17 @@ El flujo termina con una sección clara de compra segura que presenta tarjetas, 
 
 La paleta negra y dorada, la jerarquía editorial y las tarjetas de compra presentan la colección **Patchwork Studio & Gem Pop** y sus variantes **Olive Suede**, **Burgundy Croc**, **Espresso Leather** y **Noir Classic**. Los bolsos regulares tienen un precio de **₡45.000** y la pieza limitada **Patchwork Studio & Gem Pop** cuesta **₡60.000**.
 
-### 6. Colección de accesorios y óptica
+### 6. Colección de relojes y lentes
 
-<a href="assets/images/ui-06-accesorios-optica-lunero.png"><img src="assets/images/ui-06-accesorios-optica-lunero.png" alt="Colección LUNERO de cinco relojes Quartz y cinco monturas geométricas" width="100%" /></a>
+<a href="assets/images/ui-06-accesorios-optica-lunero.png"><img src="assets/images/ui-06-accesorios-optica-lunero.png" alt="Colección LUNERO de cinco relojes Quartz y cinco lentes geométricos" width="100%" /></a>
 
-La sección reúne cinco relojes de la serie **Candado Felino** (W-01–W-05) y cinco monturas geométricas (E-01–E-05). Los acabados **Verde Oliva**, **Tartán Escocés**, **Patchwork Multicolor** y **Tonos Oscuros** coordinan ambas líneas.
+La sección destaca los cinco relojes de la serie **Candado Felino** (W-01–W-05) y presenta cinco diseños de lentes geométricos (E-01–E-05). Los acabados **Verde Oliva**, **Tartán Escocés**, **Patchwork Multicolor** y **Tonos Oscuros** coordinan ambas líneas.
+
+### 7. Detalles de bolsos, relojes y lentes
+
+<a href="assets/images/ui-07-detalles-bolsos-relojes-lentes.png"><img src="assets/images/ui-07-detalles-bolsos-relojes-lentes.png" alt="Imagen de detalle de relojes LUNERO, lentes geométricos y bolsos de la colección" width="100%" /></a>
+
+Esta lámina independiente pone en primer plano la serie de relojes **Candado Felino** y muestra detalles de los lentes y los bolsos, usando las fotografías de los productos.
 
 ## Tecnología utilizada
 
@@ -123,7 +129,7 @@ Topi/
 │       ├── lunero-hands.jpg
 │       ├── lunero-necklace.jpg
 │       ├── store-preview-chain-fixed.png
-│       ├── ui-01-hero-chain-fixed.png ... ui-06-accesorios-optica-lunero.png
+│       ├── ui-01-hero-chain-fixed.png ... ui-07-detalles-bolsos-relojes-lentes.png
 │       └── accessories/
 │           ├── watch-w01-olive.jpg ... watch-w05-patchwork.jpg
 │           └── eyewear-e01-tortoise-amber.jpg ... eyewear-e05-patchwork-studs.jpg
