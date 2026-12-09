@@ -72,7 +72,7 @@ La sección destaca los cinco relojes de la serie **Candado Felino** (W-01–W-0
 
 ### 7. Detalles de bolsos, relojes y lentes
 
-<a href="assets/images/ui-07-detalles-bolsos-relojes-lentes.png"><img src="assets/images/ui-07-detalles-bolsos-relojes-lentes.png" alt="Imagen de detalle de relojes LUNERO, lentes geométricos y bolsos de la colección" width="100%" /></a>
+<a href="assets/images/ui-07-detalles-redesign-clean-logo.png"><img src="assets/images/ui-07-detalles-redesign-clean-logo.png" alt="Nuevo diseño de detalle de relojes LUNERO, lentes geométricos y bolsos de la colección" width="100%" /></a>
 
 Esta lámina independiente pone en primer plano la serie de relojes **Candado Felino** y resalta el candado dorado del W-01 con un acercamiento de su fotografía original. También muestra detalles de los lentes y los bolsos.
 
