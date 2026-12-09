@@ -152,20 +152,20 @@ lunero-jewelry/
 ## Funcionalidades incorporadas
 
 - **Ficha individual de producto:** cada pieza abre una ficha con fotografías, descripción, materiales, disponibilidad, variantes y cantidad.
-- **Checkout en modo prueba:** el carrito permite revisar variantes, completar datos de envío y usar una tarjeta de prueba. Los pedidos se guardan localmente para demostrar el flujo sin realizar cobros reales.
-- **Panel administrativo local:** el enlace `Admin` del pie de página muestra productos, inventario con controles de stock, pedidos de prueba y clientes registrados en el navegador.
-- **Responsive:** se añadieron estados específicos para teléfonos pequeños, tabletas y escritorio en navegación, galería, filtros, carrito, fichas, checkout y panel.
+- **Flujo de compra local:** el carrito permite revisar variantes y completar los datos de envío. Los pedidos se guardan en el navegador y no generan cobros reales.
+- **Panel administrativo local:** el enlace `Administración` del pie de página reúne productos, inventario, pedidos y clientes registrados en el navegador.
+- **Responsive:** la navegación, la galería, los filtros, el carrito, las fichas y el panel se adaptan a teléfonos, tabletas y escritorio.
 
 > La pasarela de pago productiva todavía requiere un backend seguro y credenciales de Stripe, PayPal u otra pasarela. El checkout incluido no envía datos de tarjeta a ningún servicio y no sustituye esa integración de producción.
-## Project Credits
+## Créditos del proyecto
 
-**Concept, Brand Identity & Visual Direction:** Betany Torres Pineda
-**UI/UX Design:** Original interface and visual composition
-**Frontend Development:** HTML5 · CSS3 · JavaScript
-**Project Type:** Independent Conceptual E-commerce Project
-**Location:** Guanacaste, Costa Rica
-**Year:** 2026
+**Concepto, identidad y dirección visual:** Betany Torres Pineda
+**Diseño UI/UX:** Interfaz y composición visual originales
+**Desarrollo frontend:** HTML5 · CSS3 · JavaScript
+**Tipo de proyecto:** Tienda conceptual independiente
+**Ubicación:** Guanacaste, Costa Rica
+**Año:** 2026
 
-Designed to explore the intersection of visual storytelling, digital experiences, and frontend development.
+Proyecto creado para explorar la relación entre narrativa visual, experiencias digitales y desarrollo frontend.
 
-© 2026 Betany Torres Pineda. All rights reserved to original brand identity and visual assets.
+© 2026 Betany Torres Pineda. Todos los derechos reservados sobre la identidad de marca y los activos visuales originales.
