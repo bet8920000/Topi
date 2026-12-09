@@ -3,6 +3,8 @@
 **Titular:** Betany Torres Pineda, para la marca LUNERO JEWELRY.
 **Vigencia en este repositorio:** versiones publicadas desde el 8 de diciembre de 2026.
 
+Este repositorio es un proyecto ficticio y de demostración. La publicación pública del código no convierte la marca ni los activos visuales en material reutilizable.
+
 ## Activos cubiertos
 
 Esta licencia cubre, en la medida en que pertenezcan al titular, la marca **LUNERO** y **LUNERO JEWELRY**, sus nombres y logotipos, el wordmark, el símbolo felino integrado en la letra “O”, la identidad visual y los diseños originales de producto. También cubre las fotografías, ilustraciones, composiciones, mockups, láminas y demás archivos visuales creados o aportados para la colección que aparecen en `assets/images/`.

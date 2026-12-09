@@ -1,5 +1,8 @@
 # LUNERO JEWELRY
 
+> **Aviso:** LUNERO JEWELRY es una tienda ficticia creada como ejemplo de programación. No es un negocio activo, no ofrece productos reales y el checkout no realiza cobros. El código puede estudiarse según su licencia; la marca, el nombre, los logotipos, las imágenes y los activos visuales son propiedad de **Betany Torres Pineda** y no se autoriza su reutilización.
+
+
 <p align="center">
   <img src="assets/images/lunero-wordmark-transparent.png" alt="Logotipo oficial de Lunero Jewelry" width="360" />
 </p>
