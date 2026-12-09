@@ -11,8 +11,13 @@
 
 <p align="center">
   <a href="https://github.com/bet8920000/Topi"><img src="https://img.shields.io/badge/status-en%20desarrollo-a9824e?style=for-the-badge" alt="Estado: en desarrollo" /></a>
-  <a href="https://github.com/bet8920000/Topi"><img src="https://img.shields.io/badge/licencia-MIT-201d1a?style=for-the-badge" alt="Licencia MIT" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/c%C3%B3digo-CC0%201.0-201d1a?style=for-the-badge" alt="Código: CC0 1.0" /></a>
+  <a href="LICENSE-ASSETS.md"><img src="https://img.shields.io/badge/marca%20e%20im%C3%A1genes-derechos%20reservados-a9824e?style=for-the-badge" alt="Marca e imágenes: derechos reservados" /></a>
 </p>
+
+## Derechos de marca y activos visuales
+
+La marca **LUNERO**, **LUNERO JEWELRY**, sus logotipos y los activos visuales propios identificados en [`LICENSE-ASSETS.md`](LICENSE-ASSETS.md) son de Andrus Torres Pineda y tienen todos los derechos reservados. No se concede una licencia pública para reutilizarlos. El código fuente especificado en [`LICENSE`](LICENSE) se mantiene bajo CC0 1.0. Las versiones anteriores del repositorio se publicaron bajo CC0; este cambio no retira retroactivamente los derechos ya concedidos sobre esas versiones.
 
 ## La tienda
 
@@ -116,6 +121,9 @@ Después abre `http://localhost:4173` en tu navegador.
 
 ```text
 Topi/
+├── LICENSE
+├── LICENSE-ASSETS.md
+├── LICENSE-CODE-CC0
 ├── index.html
 ├── styles.css
 ├── script.js
