@@ -57,11 +57,11 @@ El catálogo incluye filtros, favoritos y acciones para añadir piezas al carrit
 
 El flujo termina con una sección clara de compra segura que presenta tarjetas, Apple Pay y PayPal, manteniendo la misma paleta negra y dorada de la marca.
 
-### 5. Próximamente: colección de bolsos
+### 5. Colección de bolsos integrada al catálogo
 
-<a href="assets/images/ui-05-bolsos-proximamente.png"><img src="assets/images/ui-05-bolsos-proximamente.png" alt="Diseño UX/UI de próxima colección de bolsos de Lunero Jewelry" width="100%" /></a>
+<a href="assets/images/ui-05-bolsos-proximamente.png"><img src="assets/images/ui-05-bolsos-proximamente.png" alt="Colección de bolsos integrada al diseño UX/UI de Lunero Jewelry" width="100%" /></a>
 
-La próxima línea ampliará el universo de Lunero con una colección de bolsos en negro, café y marfil. Esta pantalla teaser anuncia el lanzamiento con una presentación editorial y el llamado **DESCUBRIR MÁS**.
+La colección adapta la idea del lookbook al UX/UI original de Lunero: conserva la navegación, la paleta negra y dorada, la jerarquía editorial y las tarjetas de compra, pero reemplaza las fotografías antiguas por **Patchwork Studio & Gem Pop** y sus variantes **Olive Suede**, **Burgundy Croc**, **Espresso Leather** y **Noir Classic**. Los bolsos regulares tienen un precio de **₡45.000** y la pieza limitada **Patchwork Studio & Gem Pop** cuesta **₡60.000**.
 
 ## Tecnología utilizada
 
