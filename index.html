@@ -110,7 +110,39 @@
     <div class="drawer-items" id="drawerItems"><div class="empty-cart">Tu carrito está esperando un poco de brillo.<br /><a href="#favoritos">Explorar piezas <span>↗</span></a></div></div>
     <div class="drawer-footer"><div><span>Subtotal</span><strong id="cartTotal">₡0</strong></div><button class="button button-dark checkout-button">IR A PAGAR <span>↗</span></button><small>Impuestos y envío se calculan al finalizar.</small></div>
   </aside><div class="drawer-backdrop" id="drawerBackdrop"></div>
-  <footer class="site-footer"><div class="brand footer-brand"><img class="brand-seal" src="assets/images/lunero-wordmark-transparent.png" alt="LUNERO JEWELRY" /></div><p>Hecho con intención para LUNERO JEWELRY · Guanacaste, Costa Rica</p><div class="footer-links"><a href="#contacto">Instagram</a><a href="#contacto">Envíos</a><a href="#contacto">Privacidad</a></div></footer>
+
+  <div class="modal-backdrop" id="modalBackdrop"></div>
+  <section class="product-modal modal" id="productModal" aria-hidden="true" role="dialog" aria-labelledby="productModalTitle">
+    <button class="modal-close" data-close-modal aria-label="Cerrar ficha">×</button>
+    <div class="product-modal-grid">
+      <div class="modal-product-image" id="modalProductImage"></div>
+      <div class="modal-product-copy">
+        <p class="eyebrow">FICHA DEL PRODUCTO</p>
+        <h2 id="productModalTitle">Producto</h2>
+        <p class="modal-price" id="modalProductPrice"></p>
+        <p class="modal-description" id="modalProductDescription"></p>
+        <dl class="product-specs"><div><dt>Materiales</dt><dd id="modalProductMaterial"></dd></div><div><dt>Disponibilidad</dt><dd id="modalProductAvailability"></dd></div></dl>
+        <label class="field-label" for="modalVariant">Selecciona una variante</label>
+        <select class="field-control" id="modalVariant"></select>
+        <div class="quantity-row"><label class="field-label" for="modalQuantity">Cantidad</label><div class="quantity-control"><button type="button" id="modalQuantityDown" aria-label="Reducir cantidad">−</button><input id="modalQuantity" value="1" inputmode="numeric" aria-label="Cantidad" /><button type="button" id="modalQuantityUp" aria-label="Aumentar cantidad">+</button></div></div>
+        <button class="button button-dark modal-add" id="modalAddButton">AÑADIR AL CARRITO <span>↗</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="checkout-modal modal" id="checkoutModal" aria-hidden="true" role="dialog" aria-labelledby="checkoutTitle">
+    <button class="modal-close" data-close-modal aria-label="Cerrar checkout">×</button>
+    <div class="checkout-head"><p class="eyebrow">CHECKOUT · MODO PRUEBA</p><h2 id="checkoutTitle">Finaliza tu pedido.</h2><p>Este flujo no cobra dinero real. Usa cualquier tarjeta de prueba; ningún dato se guarda.</p></div>
+    <div class="checkout-layout"><form id="checkoutForm" class="checkout-form"><div class="form-two"><label>Nombre completo<input name="name" required autocomplete="name" /></label><label>Correo electrónico<input type="email" name="email" required autocomplete="email" /></label></div><label>Dirección de envío<input name="address" required autocomplete="street-address" /></label><div class="form-two"><label>Tarjeta de prueba<input name="card" inputmode="numeric" placeholder="4242 4242 4242 4242" pattern="[0-9 ]{12,19}" required /></label><label>Vencimiento / CVC<input name="expiry" placeholder="12/30 · 123" required /></label></div><button class="button button-dark" type="submit">CONFIRMAR PEDIDO DE PRUEBA <span>↗</span></button><p class="checkout-message" id="checkoutMessage" aria-live="polite"></p></form><aside class="checkout-summary"><p class="eyebrow">RESUMEN</p><div id="checkoutItems"></div><div class="summary-total"><span>Total</span><strong id="checkoutTotal">₡0</strong></div></aside></div>
+  </section>
+
+  <section class="admin-modal modal" id="adminModal" aria-hidden="true" role="dialog" aria-labelledby="adminTitle">
+    <button class="modal-close" data-close-modal aria-label="Cerrar panel">×</button>
+    <div class="admin-head"><div><p class="eyebrow">LUNERO · ADMINISTRACIÓN</p><h2 id="adminTitle">Panel de control.</h2><p>Vista local de demostración para inventario, productos, pedidos y clientes.</p></div><button class="button button-outline" id="adminReset">RESTABLECER DATOS</button></div>
+    <div class="admin-stats"><div><span>Productos activos</span><strong id="adminProductCount">0</strong></div><div><span>Unidades disponibles</span><strong id="adminStockCount">0</strong></div><div><span>Pedidos de prueba</span><strong id="adminOrderCount">0</strong></div><div><span>Clientes</span><strong id="adminCustomerCount">0</strong></div></div>
+    <div class="admin-columns"><div><h3>Inventario y productos</h3><div id="inventoryTable" class="admin-table"></div></div><div><h3>Pedidos recientes</h3><div id="ordersTable" class="admin-table"></div><h3 class="admin-subheading">Clientes</h3><div id="customersTable" class="admin-table"></div></div></div>
+  </section>
+  <footer class="site-footer"><div class="brand footer-brand"><img class="brand-seal" src="assets/images/lunero-wordmark-transparent.png" alt="LUNERO JEWELRY" /></div><p>Hecho con intención para LUNERO JEWELRY · Guanacaste, Costa Rica</p><div class="footer-links"><a href="#contacto">Instagram</a><a href="#contacto">Envíos</a><a href="#contacto">Privacidad</a><button class="admin-link" id="adminLink">Admin</button></div></footer>
   <script src="script.js"></script>
 </body>
 </html>

@@ -147,3 +147,12 @@ Topi/
 ---
 
 <p align="center">Hecho con intención para LUNERO JEWELRY · Guanacaste, Costa Rica</p>
+
+## Funcionalidades incorporadas
+
+- **Ficha individual de producto:** cada pieza abre una ficha con fotografías, descripción, materiales, disponibilidad, variantes y cantidad.
+- **Checkout en modo prueba:** el carrito permite revisar variantes, completar datos de envío y usar una tarjeta de prueba. Los pedidos se guardan localmente para demostrar el flujo sin realizar cobros reales.
+- **Panel administrativo local:** el enlace `Admin` del pie de página muestra productos, inventario con controles de stock, pedidos de prueba y clientes registrados en el navegador.
+- **Responsive:** se añadieron estados específicos para teléfonos pequeños, tabletas y escritorio en navegación, galería, filtros, carrito, fichas, checkout y panel.
+
+> La pasarela de pago productiva todavía requiere un backend seguro y credenciales de Stripe, PayPal u otra pasarela. El checkout incluido no envía datos de tarjeta a ningún servicio y no sustituye esa integración de producción.
