@@ -1,6 +1,6 @@
 # LUNERO JEWELRY
 
-> **Aviso:** LUNERO JEWELRY es una tienda ficticia creada como ejemplo de programación. No es un negocio activo, no ofrece productos reales y el checkout no realiza cobros. El código puede estudiarse según su licencia; la marca, el nombre, los logotipos, las imágenes y los activos visuales son propiedad de **Betany Torres Pineda** y no se autoriza su reutilización.
+> **Aviso:** LUNERO JEWELRY es una tienda creada para este proyecto. No es un negocio activo, no ofrece productos reales y el checkout no realiza cobros. El código puede estudiarse según su licencia; la marca, el nombre, los logotipos, las imágenes y los activos visuales son propiedad de **Betany Torres Pineda** y no se autoriza su reutilización.
 
 
 <p align="center">
@@ -24,7 +24,7 @@ La marca **LUNERO**, **LUNERO JEWELRY**, sus logotipos y los activos visuales pr
 
 ## La tienda
 
-Lunero Jewelry es una experiencia de joyería editorial de lujo: fondo negro, detalles dorados, tipografía marfil y fotografías consistentes de manos, orejas, cuello y producto. La “O” del nombre se representa como un gato en el logotipo oficial.
+Lunero Jewelry es una tienda editorial de joyería con fondo negro, detalles dorados, tipografía marfil y fotografías de producto, manos, orejas y cuello. La “O” del logotipo incorpora la ilustración del gato de la marca.
 
 <p align="center">
   <img src="assets/images/store-preview-chain-fixed.png" alt="Vista previa de la tienda online Lunero Jewelry" width="100%" />
@@ -32,55 +32,55 @@ Lunero Jewelry es una experiencia de joyería editorial de lujo: fondo negro, de
 
 ## Recorrido UI/UX
 
-La presentación de abajo sigue el recorrido de una persona dentro de la tienda. Cada pantalla muestra una parte diferente del flujo y puede abrirse individualmente para verla en tamaño completo.
+Estas pantallas recorren las partes principales de la tienda. Cada imagen enlaza a su versión completa.
 
 ### 1. Entrada de marca
 
 <a href="assets/images/ui-01-hero-chain-fixed.png"><img src="assets/images/ui-01-hero-chain-fixed.png" alt="Pantalla inicial con logo, hero y navegación de Lunero Jewelry" width="100%" /></a>
 
-El primer contacto presenta el logo oficial, la propuesta de valor, la navegación principal, el buscador, la bandera de Estados Unidos, la moneda USD y el acceso al carrito.
+La portada reúne el logotipo oficial, la propuesta de valor, la navegación, el buscador, el selector de región y el acceso al carrito.
 
 ### 2. Exploración por tipo de joyería
 
 <a href="assets/images/ui-02-colecciones-chain-fixed.png"><img src="assets/images/ui-02-colecciones-chain-fixed.png" alt="Sección UI de tipos de joyería: collares, anillos, aretes y sets" width="100%" /></a>
 
-La persona puede avanzar por las secciones **Collares**, **Anillos**, **Aretes** y **Sets**, con fotografías editoriales y llamadas claras para continuar hacia el catálogo.
+La navegación por categorías incluye **Collares**, **Anillos**, **Aretes** y **Sets**, con fotografías editoriales y enlaces directos al catálogo.
 
 ### 3. Catálogo visual de joyería
 
 <a href="assets/images/ui-03-catalogo-crc-chain-fixed.png"><img src="assets/images/ui-03-catalogo-crc-chain-fixed.png" alt="Catálogo visual de joyería con diseños editoriales" width="100%" /></a>
 
-La composición presenta collares, aretes y anillos con fotografías editoriales, materiales destacados y una navegación pensada para explorar cada diseño. El catálogo incluye filtros, favoritos y acciones para añadir piezas al carrito.
+La composición presenta collares, aretes y anillos con fotografías editoriales y materiales destacados. El catálogo incluye filtros, favoritos y acciones para incorporar piezas al carrito.
 
 ### 4. Compra y formas de pago
 
 <a href="assets/images/ui-04-pagos-chain-fixed.png"><img src="assets/images/ui-04-pagos-chain-fixed.png" alt="Sección de formas de pago de Lunero Jewelry" width="100%" /></a>
 
-El flujo termina con una sección de compra segura que muestra Visa, Mastercard, American Express, Apple Pay y PayPal, dentro de la paleta negra y dorada de la marca.
+La sección de compra segura reúne Visa, Mastercard, American Express, Apple Pay y PayPal dentro de la misma paleta negra y dorada.
 
 ### 5. Próximamente: colección de bolsos
 
 <a href="assets/images/ui-05-bolsos-jewelry-palette-olive-fixed.png"><img src="assets/images/ui-05-bolsos-jewelry-palette-olive-fixed.png" alt="Colección de bolsos integrada a la paleta UX/UI original de Lunero Jewelry con emblemas plateados y correa completa" width="100%" /></a>
 
-La paleta negra y dorada, la jerarquía editorial y las tarjetas de compra presentan la colección **Patchwork Studio & Gem Pop** y sus variantes **Olive Suede**, **Burgundy Croc**, **Espresso Leather** y **Noir Classic**. Las imágenes muestran bolsos de siluetas estructuradas, acabados tipo suede, croco y cuero, herrajes metálicos, correas completas y una pieza limitada de patchwork multicolor.
+La paleta negra y dorada, la jerarquía editorial y las tarjetas de compra presentan la colección **Patchwork Studio & Gem Pop** y sus variantes **Olive Suede**, **Burgundy Croc**, **Espresso Leather** y **Noir Classic**. Las imágenes muestran bolsos estructurados con acabados tipo suede, croco y cuero, herrajes metálicos, correas completas y una pieza limitada de patchwork multicolor.
 
 ### 6. Colección de relojes y lentes
 
 <a href="assets/images/ui-06-accesorios-optica-lunero.png"><img src="assets/images/ui-06-accesorios-optica-lunero.png" alt="Colección LUNERO de cinco relojes Quartz y cinco lentes geométricos" width="100%" /></a>
 
-La sección destaca los cinco relojes de la serie **Candado Felino** (W-01–W-05) y presenta cinco diseños de lentes geométricos (E-01–E-05). Los acabados **Verde Oliva**, **Tartán Escocés**, **Patchwork Multicolor** y **Tonos Oscuros** coordinan ambas líneas.
+La sección reúne cinco relojes de la serie **Candado Felino** (W-01–W-05) y cinco diseños de lentes geométricos (E-01–E-05). Los acabados **Verde Oliva**, **Tartán Escocés**, **Patchwork Multicolor** y **Tonos Oscuros** conectan ambas líneas.
 
 ### 7. Detalles de bolsos, relojes y lentes
 
 <a href="assets/images/ui-07-detalles-redesign-clean-logo.png"><img src="assets/images/ui-07-detalles-redesign-clean-logo.png" alt="Nuevo diseño de detalle de relojes LUNERO, lentes geométricos y bolsos de la colección" width="100%" /></a>
 
-Esta lámina independiente pone en primer plano la serie de relojes **Candado Felino** y resalta el candado dorado del W-01 con un acercamiento de su fotografía original. También muestra detalles de los lentes y los bolsos.
+Esta lámina pone en primer plano la serie de relojes **Candado Felino** y el candado dorado del W-01 mediante un acercamiento de su fotografía original. También reúne detalles de los lentes y los bolsos.
 
 ### 8. Edición masculina · Colección Felina
 
 <a href="assets/images/masculine/section-preview.png"><img src="assets/images/masculine/section-preview.png" alt="Sección masculina de la Colección Felina con relojes circulares y rectangulares" width="100%" /></a>
 
-La nueva sección masculina presenta la línea de relojería **Candado Felino**: cuatro acabados de caja circular, además de un cuarteto arquitectónico con brazalete metálico articulado.
+La sección masculina presenta la línea de relojería **Candado Felino** con cuatro acabados de caja circular y un cuarteto arquitectónico con brazalete metálico articulado.
 
 ## Tecnología utilizada
 
@@ -92,11 +92,11 @@ La nueva sección masculina presenta la línea de relojería **Candado Felino**:
   <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages" />
 </p>
 
-- **HTML5 semántico:** estructura de la tienda, colecciones, catálogo, pagos, newsletter y carrito.
-- **CSS3:** diseño responsive, layout editorial, tarjetas, estados hover, overlays, buscador y detalles dorados.
+- **HTML5 semántico:** estructura de la tienda, las colecciones, el catálogo, los pagos, el formulario y el carrito.
+- **CSS3:** estilos responsive, composición editorial, tarjetas, estados hover, buscador y detalles dorados.
 - **JavaScript vanilla:** filtros, búsqueda, favoritos, menú móvil, suscripción, carrito lateral y subtotal en CRC.
-- **Imágenes locales:** logo oficial y fotografías editoriales de manos, orejas, cuello y producto dentro de `assets/images/`.
-- **GitHub:** control de versiones, documentación visual y publicación del proyecto.
+- **Imágenes locales:** logotipo oficial y fotografías editoriales guardadas en `assets/images/`.
+- **GitHub:** código fuente, historial y documentación visual del proyecto.
 
 ## Funciones principales
 
