@@ -116,27 +116,26 @@ Después abre `http://localhost:4173` en tu navegador.
 ## Estructura
 
 ```text
-Topi/
+lunero-jewelry/
+├── .gitattributes
 ├── LICENSE
 ├── LICENSE-ASSETS.md
 ├── LICENSE-CODE-CC0
 ├── index.html
 ├── styles.css
-├── script.js
+├── app.js
 ├── assets/
 │   └── images/
 │       ├── lunero-logo.jpg
 │       ├── lunero-wordmark.jpg
 │       ├── lunero-wordmark-transparent.png
 │       ├── lunero-detail.jpg
+│       ├── lunero-detail-chain-fixed.png
 │       ├── lunero-earrings.jpg
 │       ├── lunero-hands.jpg
 │       ├── lunero-necklace.jpg
 │       ├── store-preview-chain-fixed.png
-│       ├── ui-01-hero-chain-fixed.png ... ui-07-detalles-bolsos-relojes-lentes.png
-│       └── accessories/
-│           ├── watch-w01-olive.jpg ... watch-w05-patchwork.jpg
-│           └── eyewear-e01-tortoise-amber.jpg ... eyewear-e05-patchwork-studs.jpg
+│       └── ui-01-hero-chain-fixed.png ... ui-07-detalles-bolsos-relojes-lentes.png
 └── README.md
 ```
 
