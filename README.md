@@ -59,7 +59,7 @@ El flujo termina con una sección clara de compra segura que presenta tarjetas, 
 
 ### 5. Próximamente: colección de bolsos
 
-<a href="assets/images/ui-05-bolsos-jewelry-palette.png"><img src="assets/images/ui-05-bolsos-jewelry-palette.png" alt="Colección de bolsos integrada a la paleta UX/UI original de Lunero Jewelry con emblemas plateados" width="100%" /></a>
+<a href="assets/images/ui-05-bolsos-jewelry-palette-olive-fixed.png"><img src="assets/images/ui-05-bolsos-jewelry-palette-olive-fixed.png" alt="Colección de bolsos integrada a la paleta UX/UI original de Lunero Jewelry con emblemas plateados y correa completa" width="100%" /></a>
 
 La paleta negra y dorada, la jerarquía editorial y las tarjetas de compra presentan la colección **Patchwork Studio & Gem Pop** y sus variantes **Olive Suede**, **Burgundy Croc**, **Espresso Leather** y **Noir Classic**. Los bolsos regulares tienen un precio de **₡45.000** y la pieza limitada **Patchwork Studio & Gem Pop** cuesta **₡60.000**.
 
@@ -117,7 +117,7 @@ Topi/
 │       ├── lunero-hands.jpg
 │       ├── lunero-necklace.jpg
 │       ├── store-preview-chain-fixed.png
-│       └── ui-01-hero-chain-fixed.png ... ui-05-bolsos-jewelry-palette.png
+│       └── ui-01-hero-chain-fixed.png ... ui-05-bolsos-jewelry-palette-olive-fixed.png
 └── README.md
 ```
 
