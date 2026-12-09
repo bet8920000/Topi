@@ -46,18 +46,11 @@ El primer contacto presenta el logo oficial, la propuesta de valor, la navegaci�
 
 La persona puede avanzar por las secciones **Collares**, **Anillos**, **Aretes** y **Sets**, con fotografías editoriales y llamadas claras para continuar hacia el catálogo.
 
-### 3. Catálogo y precios en Costa Rica
+### 3. Catálogo visual de joyería
 
-<a href="assets/images/ui-03-catalogo-crc-chain-fixed.png"><img src="assets/images/ui-03-catalogo-crc-chain-fixed.png" alt="Catálogo de joyería con precios en colones costarricenses" width="100%" /></a>
+<a href="assets/images/ui-03-catalogo-crc-chain-fixed.png"><img src="assets/images/ui-03-catalogo-crc-chain-fixed.png" alt="Catálogo visual de joyería con diseños editoriales" width="100%" /></a>
 
-Los productos se muestran con precios en colones costarricenses:
-
-- Collar Sol Mini — **₡29.900**
-- Aretes Aura — **₡21.500**
-- Anillo Órbita — **₡18.900**
-- Collar Mía — **₡33.000**
-
-El catálogo incluye filtros, favoritos y acciones para añadir piezas al carrito.
+La composición presenta collares, aretes y anillos con fotografías editoriales, materiales destacados y una navegación pensada para explorar cada diseño. El catálogo incluye filtros, favoritos y acciones para añadir piezas al carrito.
 
 ### 4. Compra y formas de pago
 
@@ -69,7 +62,7 @@ El flujo termina con una sección clara de compra segura que presenta tarjetas, 
 
 <a href="assets/images/ui-05-bolsos-jewelry-palette-olive-fixed.png"><img src="assets/images/ui-05-bolsos-jewelry-palette-olive-fixed.png" alt="Colección de bolsos integrada a la paleta UX/UI original de Lunero Jewelry con emblemas plateados y correa completa" width="100%" /></a>
 
-La paleta negra y dorada, la jerarquía editorial y las tarjetas de compra presentan la colección **Patchwork Studio & Gem Pop** y sus variantes **Olive Suede**, **Burgundy Croc**, **Espresso Leather** y **Noir Classic**. Los bolsos regulares tienen un precio de **₡45.000** y la pieza limitada **Patchwork Studio & Gem Pop** cuesta **₡60.000**.
+La paleta negra y dorada, la jerarquía editorial y las tarjetas de compra presentan la colección **Patchwork Studio & Gem Pop** y sus variantes **Olive Suede**, **Burgundy Croc**, **Espresso Leather** y **Noir Classic**. Las imágenes muestran bolsos de siluetas estructuradas, acabados tipo suede, croco y cuero, herrajes metálicos, correas completas y una pieza limitada de patchwork multicolor.
 
 ### 6. Colección de relojes y lentes
 
