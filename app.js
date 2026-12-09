@@ -110,3 +110,70 @@ renderCart();
     debounce
   });
 })();
+
+/* Sample catalog data for portfolio demonstrations; no payment provider is connected. */
+(() => {
+  const sampleCatalog = Object.freeze([
+    { sku: 'LUN-NK-001', name: 'Collar Sol Mini', category: 'necklaces', material: 'Oro 14k', price: 29900, stock: 8, tags: ['delicado', 'capas', 'diario'] },
+    { sku: 'LUN-ER-002', name: 'Aretes Aura', category: 'earrings', material: 'Baño de oro', price: 21500, stock: 12, tags: ['ligero', 'brillo', 'esencial'] },
+    { sku: 'LUN-RG-003', name: 'Anillo Órbita', category: 'rings', material: 'Plata 925', price: 18900, stock: 5, tags: ['escultural', 'pulido', 'unisex'] },
+    { sku: 'LUN-NK-004', name: 'Collar Mía', category: 'necklaces', material: 'Oro 14k y perla', price: 33000, stock: 6, tags: ['perla', 'sutil', 'regalo'] },
+    { sku: 'LUN-BG-005', name: 'Olive Suede', category: 'bags', material: 'Suede y herrajes metálicos', price: 45000, stock: 3, tags: ['oliva', 'textura', 'correa'] },
+    { sku: 'LUN-BG-006', name: 'Burgundy Croe', category: 'bags', material: 'Acabado croco y cadena', price: 45000, stock: 4, tags: ['borgoña', 'estructurado', 'cadena'] },
+    { sku: 'LUN-WT-007', name: 'Candado Felino W-01', category: 'watches', material: 'Acero y acabado dorado', price: 52000, stock: 2, tags: ['reloj', 'candado', 'felino'] },
+    { sku: 'LUN-EY-008', name: 'Tortoise Amber E-01', category: 'eyewear', material: 'Acetato y lentes tintados', price: 38000, stock: 7, tags: ['geométrico', 'ámbar', 'óptica'] }
+  ]);
+
+  const toCents = value => Math.max(0, Math.round(Number(value) * 100));
+  const fromCents = value => Math.round(Number(value) || 0) / 100;
+  const sum = values => values.reduce((total, value) => total + Number(value || 0), 0);
+  const findSku = sku => sampleCatalog.find(item => item.sku === String(sku).toUpperCase()) || null;
+  const findByCategory = category => sampleCatalog.filter(item => item.category === category);
+  const search = query => {
+    const normalized = String(query || '').trim().toLocaleLowerCase();
+    if (!normalized) return [...sampleCatalog];
+    return sampleCatalog.filter(item => [item.name, item.category, item.material, ...item.tags].join(' ').toLocaleLowerCase().includes(normalized));
+  };
+  const available = (item, quantity = 1) => Boolean(item && item.stock >= Math.max(1, Number(quantity) || 1));
+  const lineTotal = (item, quantity = 1) => item ? toCents(item.price) * Math.max(1, Number(quantity) || 1) : 0;
+  const subtotal = lines => sum(lines.map(line => lineTotal(findSku(line.sku), line.quantity)));
+  const shipping = amountInCents => amountInCents >= toCents(70000) ? 0 : toCents(3500);
+  const tax = amount => Math.round(amount * 0.13);
+  const total = lines => {
+    const base = subtotal(lines);
+    return base + shipping(base) + tax(base);
+  };
+  const summarize = lines => lines.map(line => {
+    const item = findSku(line.sku);
+    const quantity = Math.max(1, Number(line.quantity) || 1);
+    return item ? { sku: item.sku, name: item.name, quantity, unitPrice: item.price, total: fromCents(lineTotal(item, quantity)) } : null;
+  }).filter(Boolean);
+  const makeOrder = (lines, customer = {}) => {
+    const safeLines = summarize(lines);
+    return Object.freeze({
+      reference: `LUN-${Date.now().toString(36).toUpperCase()}`,
+      status: 'sample',
+      customer: { name: String(customer.name || 'Portfolio visitor'), email: String(customer.email || '') },
+      lines: safeLines,
+      subtotal: fromCents(subtotal(lines)),
+      shipping: fromCents(shipping(subtotal(lines))),
+      tax: fromCents(tax(subtotal(lines))),
+      total: fromCents(total(lines))
+    });
+  };
+  const inventoryValue = items => sum(items.map(item => toCents(item.price) * item.stock)) / 100;
+  const categories = () => [...new Set(sampleCatalog.map(item => item.category))];
+
+  window.LuneroSampleData = Object.freeze({
+    catalog: sampleCatalog,
+    categories,
+    findSku,
+    findByCategory,
+    search,
+    available,
+    summarize,
+    makeOrder,
+    inventoryValue,
+    calculations: Object.freeze({ toCents, fromCents, subtotal, shipping, tax, total })
+  });
+})();
