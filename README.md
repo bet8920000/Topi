@@ -56,7 +56,7 @@ La composición presenta collares, aretes y anillos con fotografías editoriales
 
 <a href="assets/images/ui-04-pagos-chain-fixed.png"><img src="assets/images/ui-04-pagos-chain-fixed.png" alt="Sección de formas de pago de Lunero Jewelry" width="100%" /></a>
 
-El flujo termina con una sección clara de compra segura que presenta tarjetas, Apple Pay y PayPal, manteniendo la misma paleta negra y dorada de la marca.
+El flujo termina con una sección de compra segura que muestra Visa, Mastercard, American Express, Apple Pay y PayPal, dentro de la paleta negra y dorada de la marca.
 
 ### 5. Próximamente: colección de bolsos
 
