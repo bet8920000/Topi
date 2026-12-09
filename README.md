@@ -62,7 +62,7 @@ El flujo termina con una sección clara de compra segura que presenta tarjetas, 
 
 <a href="assets/images/ui-05-bolsos-jewelry-palette-olive-fixed.png"><img src="assets/images/ui-05-bolsos-jewelry-palette-olive-fixed.png" alt="Colección de bolsos integrada a la paleta UX/UI original de Lunero Jewelry con emblemas plateados y correa completa" width="100%" /></a>
 
-La paleta negra y dorada, la jerarquía editorial y las tarjetas de compra presentan la colección **Patchwork Studio & Gem Pop** y sus variantes **Olive Suede**, **Burgundy Croc**, **Espresso Leather** y **Noir Classic**. Las imágenes muestran bolsos de siluetas estructuradas, acabados tipo suede, croco y cuero, herrajes metálicos, correas completas y una pieza limitada de patchwork multicolor.
+La paleta negra y dorada, la jerarquía editorial y las tarjetas de compra presentan la colección **Patchwork Studio & Gem Pop** y sus variantes **Olive Suede**, **Burgundy Croe**, **Espresso Leather** y **Noir Classic**. Las imágenes muestran bolsos de siluetas estructuradas, acabados tipo suede, croco y cuero, herrajes metálicos, correas completas y una pieza limitada de patchwork multicolor.
 
 ### 6. Colección de relojes y lentes
 
