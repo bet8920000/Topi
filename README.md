@@ -61,7 +61,7 @@ El flujo termina con una sección clara de compra segura que presenta tarjetas, 
 
 <a href="assets/images/ui-05-bolsos-coleccion-dark-silver.png"><img src="assets/images/ui-05-bolsos-coleccion-dark-silver.png" alt="Colección de bolsos integrada al diseño UX/UI oscuro de Lunero Jewelry con emblemas plateados" width="100%" /></a>
 
-La colección adapta la idea del lookbook al UX/UI original de Lunero: conserva la navegación, la paleta negra y dorada, la jerarquía editorial y las tarjetas de compra, pero reemplaza las fotografías antiguas por **Patchwork Studio & Gem Pop** y sus variantes **Olive Suede**, **Burgundy Croc**, **Espresso Leather** y **Noir Classic**. Los bolsos regulares tienen un precio de **₡45.000** y la pieza limitada **Patchwork Studio & Gem Pop** cuesta **₡60.000**.
+La paleta negra y dorada, la jerarquía editorial y las tarjetas de compra presentan la colección **Patchwork Studio & Gem Pop** y sus variantes **Olive Suede**, **Burgundy Croc**, **Espresso Leather** y **Noir Classic**. Los bolsos regulares tienen un precio de **₡45.000** y la pieza limitada **Patchwork Studio & Gem Pop** cuesta **₡60.000**.
 
 ## Tecnología utilizada
 
