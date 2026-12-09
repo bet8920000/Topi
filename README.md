@@ -57,6 +57,12 @@ El catálogo incluye filtros, favoritos y acciones para añadir piezas al carrit
 
 El flujo termina con una sección clara de compra segura que presenta tarjetas, Apple Pay y PayPal, manteniendo la misma paleta negra y dorada de la marca.
 
+### 5. Próximamente: colección de bolsos
+
+<a href="assets/images/ui-05-bolsos-proximamente.png"><img src="assets/images/ui-05-bolsos-proximamente.png" alt="Diseño UX/UI de próxima colección de bolsos de Lunero Jewelry" width="100%" /></a>
+
+La próxima línea ampliará el universo de Lunero con una colección de bolsos en negro, café y marfil. Esta pantalla teaser anuncia el lanzamiento con una presentación editorial y el llamado **DESCUBRIR MÁS**.
+
 ## Tecnología utilizada
 
 <p>
@@ -111,7 +117,7 @@ Topi/
 │       ├── lunero-hands.jpg
 │       ├── lunero-necklace.jpg
 │       ├── store-preview-chain-fixed.png
-│       └── ui-01-hero-chain-fixed.png ... ui-04-pagos-chain-fixed.png
+│       └── ui-01-hero-chain-fixed.png ... ui-05-bolsos-proximamente.png
 └── README.md
 ```
 
