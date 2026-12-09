@@ -152,3 +152,15 @@ Topi/
 - **Responsive:** se añadieron estados específicos para teléfonos pequeños, tabletas y escritorio en navegación, galería, filtros, carrito, fichas, checkout y panel.
 
 > La pasarela de pago productiva todavía requiere un backend seguro y credenciales de Stripe, PayPal u otra pasarela. El checkout incluido no envía datos de tarjeta a ningún servicio y no sustituye esa integración de producción.
+## Project Credits
+
+**Concept, Brand Identity & Visual Direction:** Betany Torres Pineda
+**UI/UX Design:** Original interface and visual composition
+**Frontend Development:** HTML5 · CSS3 · JavaScript
+**Project Type:** Independent Conceptual E-commerce Project
+**Location:** Guanacaste, Costa Rica
+**Year:** 2026
+
+Designed to explore the intersection of visual storytelling, digital experiences, and frontend development.
+
+© 2026 Betany Torres Pineda. All rights reserved to original brand identity and visual assets.
