@@ -47,3 +47,66 @@ $('#adminLink').addEventListener('click',()=>{renderAdmin();openModal($('#adminM
 const searchPanel=$('#searchPanel'), searchInput=$('#searchInput'); const closeSearch=()=>{searchPanel.classList.remove('is-open');searchPanel.setAttribute('aria-hidden','true');}; $('#searchButton').addEventListener('click',()=>{searchPanel.classList.add('is-open');searchPanel.setAttribute('aria-hidden','false');setTimeout(()=>searchInput.focus(),100);}); $('#searchClose').addEventListener('click',closeSearch); $('#searchForm').addEventListener('submit',event=>{event.preventDefault();const text=searchInput.value.trim().toLowerCase();products.forEach(card=>card.hidden=!!text&&!card.textContent.toLowerCase().includes(text));closeSearch();$('#favoritos').scrollIntoView({behavior:'smooth'});});
 $('#newsletterForm').addEventListener('submit',event=>{event.preventDefault();$('#formMessage').textContent='Gracias por suscribirte. Tu descuento llegará por correo.';event.target.reset();}); $('.menu-toggle').addEventListener('click',()=>$('.main-nav').classList.toggle('mobile-open')); document.querySelectorAll('.main-nav a').forEach(link=>link.addEventListener('click',()=>$('.main-nav').classList.remove('mobile-open')));
 renderCart();
+
+/* Internal helpers kept outside the storefront presentation layer. */
+(() => {
+  const storage = {
+    read(key, fallback = null) {
+      try {
+        const value = window.localStorage.getItem(key);
+        return value === null ? fallback : JSON.parse(value);
+      } catch {
+        return fallback;
+      }
+    },
+    write(key, value) {
+      try {
+        window.localStorage.setItem(key, JSON.stringify(value));
+        return true;
+      } catch {
+        return false;
+      }
+    },
+    remove(key) {
+      try {
+        window.localStorage.removeItem(key);
+        return true;
+      } catch {
+        return false;
+      }
+    }
+  };
+
+  const clamp = (value, minimum, maximum) => Math.min(Math.max(value, minimum), maximum);
+  const formatCRC = value => `₡${Math.round(Number(value) || 0).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.')}`;
+  const normalizeText = value => String(value ?? '').trim().replace(/\s+/g, ' ');
+  const isEmail = value => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(normalizeText(value));
+  const isPositiveInteger = value => Number.isInteger(Number(value)) && Number(value) > 0;
+  const toArray = value => Array.from(value || []);
+  const escapeHTML = value => normalizeText(value).replace(/[&<>'"]/g, character => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    "'": '&#39;',
+    '"': '&quot;'
+  })[character]);
+  const debounce = (callback, delay = 250) => {
+    let timer;
+    return (...args) => {
+      window.clearTimeout(timer);
+      timer = window.setTimeout(() => callback(...args), delay);
+    };
+  };
+
+  window.LuneroUtils = Object.freeze({
+    storage,
+    clamp,
+    formatCRC,
+    normalizeText,
+    isEmail,
+    isPositiveInteger,
+    toArray,
+    escapeHTML,
+    debounce
+  });
+})();
