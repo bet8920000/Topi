@@ -76,6 +76,12 @@ La sección destaca los cinco relojes de la serie **Candado Felino** (W-01–W-0
 
 Esta lámina independiente pone en primer plano la serie de relojes **Candado Felino** y resalta el candado dorado del W-01 con un acercamiento de su fotografía original. También muestra detalles de los lentes y los bolsos.
 
+### 8. Edición masculina · Colección Felina
+
+<a href="assets/images/masculine/section-preview.png"><img src="assets/images/masculine/section-preview.png" alt="Sección masculina de la Colección Felina con relojes circulares y rectangulares" width="100%" /></a>
+
+La nueva sección masculina presenta la línea de relojería **Candado Felino**: cuatro acabados de caja circular, además de un cuarteto arquitectónico con brazalete metálico articulado.
+
 ## Tecnología utilizada
 
 <p>
