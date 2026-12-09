@@ -57,7 +57,7 @@ El catálogo incluye filtros, favoritos y acciones para añadir piezas al carrit
 
 El flujo termina con una sección clara de compra segura que presenta tarjetas, Apple Pay y PayPal, manteniendo la misma paleta negra y dorada de la marca.
 
-### 5. Colección de bolsos integrada al catálogo
+### 5. Próximamente: colección de bolsos
 
 <a href="assets/images/ui-05-bolsos-proximamente.png"><img src="assets/images/ui-05-bolsos-proximamente.png" alt="Colección de bolsos integrada al diseño UX/UI de Lunero Jewelry" width="100%" /></a>
 
